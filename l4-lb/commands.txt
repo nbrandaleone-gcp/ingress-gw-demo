@@ -1,0 +1,5 @@
+# Create deployment and svc
+
+kubectl create deployment nginx-deploy --image=nginx --replicas=3
+kubectl expose deployment/nginx-deploy --port=80 --type=LoadBalancer
+kubectl scale --replicas=3 deployment/nginx-deploy

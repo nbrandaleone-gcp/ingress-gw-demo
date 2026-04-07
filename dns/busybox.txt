@@ -1,0 +1,6 @@
+kubectl exec busybox -- nslookup hello-world-1.default.svc.cluster.local.
+kubectl exec busybox -- nslookup hello-world-2.default.svc.cluster.local.
+kubectl exec -ti busybox -- nslookup kubernetes.default
+kubernetes.default.svc.cluster.local
+
+kubectl exec busybox -- cat /etc/resolv.conf
